@@ -1,0 +1,7 @@
+node_modules/
+*.log
+npm-debug.log*
+results.json
+cleanup-plan.json
+.DS_Store
+coverage/

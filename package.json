@@ -1,0 +1,31 @@
+{
+  "name": "data-dust",
+  "version": "1.0.0",
+  "description": "CLI tool that automatically finds old, unused local docker volumes and images and cleans them up based on LLM analysis",
+  "main": "index.js",
+  "bin": {
+    "data-dust": "./cli.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "docker",
+    "cleanup",
+    "volumes",
+    "images",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
